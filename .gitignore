@@ -1,0 +1,35 @@
+# Gradle specific
+    .gradle/
+    build/
+
+    # Ignore Gradle Wrapper JAR
+    !gradle/wrapper/gradle-wrapper.jar
+
+    # Eclipse/IntelliJ IDEA/VSC
+    .idea/
+    *.iml
+    .classpath
+    .project
+
+    #database
+    currency_conversion.db
+
+    # macOS specific
+    .DS_Store
+
+    # Windows specific
+    Thumbs.db
+
+    # Logs
+    *.log
+
+    # Generated files
+    out/
+
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+*.xml
+*.iml
